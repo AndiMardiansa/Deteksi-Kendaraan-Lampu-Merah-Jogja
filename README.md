@@ -1,4 +1,4 @@
-# Projek Citra CCTV RSUD
+# Deteksi Kendaraan Lampu Merah Jogja
 
 Program deteksi kendaraan dari CCTV lampu merah Jogja (cctv.jogjakota.go.id) memakai YOLOv8.
 
